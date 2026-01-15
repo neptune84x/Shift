@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct QTMuxerApp: App {
+struct ShiftApp: App {
     var body: some Scene {
         WindowGroup {
             QueueView()
